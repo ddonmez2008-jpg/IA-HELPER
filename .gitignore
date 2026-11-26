@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+ia-demo-video/scripts/fonts/
+.DS_Store
